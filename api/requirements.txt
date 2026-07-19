@@ -1,0 +1,13 @@
+# AI Employee Platform - FastAPI 主服务
+# 负责员工管理、任务调度、对外 API 接口
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.9.0
+pydantic-settings==2.5.0
+sqlalchemy[asyncio]==2.0.35
+asyncpg==0.29.0
+httpx==0.27.0
+redis==5.0.8
+openai==1.50.0
+python-dotenv==1.0.1

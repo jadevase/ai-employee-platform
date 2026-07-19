@@ -1,0 +1,84 @@
+# compose-ai.yml
+# AI 核心服务层：FastAPI + LangGraph + Chainlit Web UI
+services:
+  employee-api:
+    image: ai-employee/api:latest
+    container_name: employee-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file: ../.env
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          cpus: "4"
+          memory: 8G
+    networks:
+      - ai-platform-net
+
+  langgraph:
+    image: ai-employee/langgraph:latest
+    container_name: langgraph
+    restart: unless-stopped
+    ports:
+      - "8100:8100"
+    env_file: ../.env
+    deploy:
+      resources:
+        limits:
+          cpus: "8"
+          memory: 16G
+    networks:
+      - ai-platform-net
+
+  chainlit:
+    image: ai-employee/chainlit:latest
+    container_name: chainlit
+    restart: unless-stopped
+    ports:
+      - "8001:8000"
+    env_file: ../.env
+    environment:
+      - EMPLOYEE_API_URL=http://employee-api:8000
+      - LANGGRAPH_URL=http://langgraph:8100
+      - CHAINLIT_DATABASE_URL=
+    volumes:
+      - ../chainlit/app.py:/app/app.py:ro
+    depends_on:
+      - employee-api
+      - langgraph
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 4G
+    networks:
+      - ai-platform-net
+
+  knowledge-mcp:
+    image: ai-employee/knowledge-mcp:latest
+    container_name: knowledge-mcp
+    restart: unless-stopped
+    ports:
+      - "8083:8000"
+    environment:
+      - EMPLOYEE_API_URL=http://employee-api:8000
+    depends_on:
+      - employee-api
+    deploy:
+      resources:
+        limits:
+          cpus: "1"
+          memory: 1G
+    networks:
+      - ai-platform-net
+
+networks:
+  ai-platform-net:
+    external: true
+    name: ai-platform-net

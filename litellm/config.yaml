@@ -1,0 +1,392 @@
+model_list:
+  # ========== GpuGeek 聚合平台 ==========
+  # endpoint: https://api.gpugeek.com/v1
+  # 支持标准 OpenAI/Claude/Gemini 接口
+
+  # --- Claude 系列 ---
+  - model_name: gpugeek-claude-4.5-sonnet
+    litellm_params:
+      model: openai/Vendor2/Claude-4.5-Sonnet
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-4.5-opus
+    litellm_params:
+      model: openai/Vendor2/Claude-4.5-Opus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-4.6-opus
+    litellm_params:
+      model: openai/Vendor2/Claude-4.6-opus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-4.6-sonnet
+    litellm_params:
+      model: openai/Vendor2/Claude-4.6-Sonnet
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-sonnet-4.6-thinking
+    litellm_params:
+      model: openai/Vendor2/Claude-sonnet-4-6-thinking
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-4.7-opus
+    litellm_params:
+      model: openai/Vendor2/Claude-4.7-opus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-4.8-opus
+    litellm_params:
+      model: openai/Vendor2/Claude-4.8-opus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-5-sonnet
+    litellm_params:
+      model: openai/Vendor2/Claude-5-Sonnet
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-5-fable
+    litellm_params:
+      model: openai/Vendor2/Claude-5-fable
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-claude-haiku-4.5
+    litellm_params:
+      model: openai/Vendor2/Claude-haiku-4-5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- GPT 系列 ---
+  - model_name: gpugeek-gpt-4o
+    litellm_params:
+      model: openai/Vendor2/GPT-4o
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-4.1
+    litellm_params:
+      model: openai/Vendor2/GPT-4.1
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5
+    litellm_params:
+      model: openai/Vendor2/GPT-5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.1
+    litellm_params:
+      model: openai/Vendor2/GPT-5.1
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.2
+    litellm_params:
+      model: openai/Vendor2/GPT-5.2
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.3-codex
+    litellm_params:
+      model: openai/Vendor2/GPT-5.3-codex
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.4
+    litellm_params:
+      model: openai/Vendor2/GPT-5.4
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.5
+    litellm_params:
+      model: openai/Vendor2/GPT-5.5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5-mini
+    litellm_params:
+      model: openai/Vendor2/GPT-5-mini
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5-pro
+    litellm_params:
+      model: openai/Vendor2/GPT-5-pro
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5-codex
+    litellm_params:
+      model: openai/Vendor2/GPT-5-codex
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.1-codex
+    litellm_params:
+      model: openai/Vendor2/GPT-5.1-codex
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.2-codex
+    litellm_params:
+      model: openai/Vendor2/GPT-5.2-codex
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.6-luna
+    litellm_params:
+      model: openai/Vendor2/GPT-5.6-luna
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.6-terra
+    litellm_params:
+      model: openai/Vendor2/GPT-5.6-terra
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gpt-5.6-sol
+    litellm_params:
+      model: openai/Vendor2/GPT-5.6-sol
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Gemini 系列 ---
+  - model_name: gpugeek-gemini-2.5-pro
+    litellm_params:
+      model: openai/Vendor2/Gemini-2.5-Pro
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gemini-2.5-flash
+    litellm_params:
+      model: openai/Vendor2/Gemini-2.5-Flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gemini-3-flash
+    litellm_params:
+      model: openai/Vendor2/Gemini-3-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gemini-3.1-pro
+    litellm_params:
+      model: openai/Vendor2/Gemini-3.1-pro
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gemini-3.1-flash-lite
+    litellm_params:
+      model: openai/Vendor2/Gemini-3.1-flash-lite
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-gemini-3.5-flash
+    litellm_params:
+      model: openai/Vendor2/Gemini-3.5-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-google-gemini-3.1-pro
+    litellm_params:
+      model: openai/Vendor2/Google-Gemini-3.1-pro
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Grok 系列 ---
+  - model_name: gpugeek-grok-4.1-fast
+    litellm_params:
+      model: openai/Vendor2/Grok-4-1-fast
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-grok-4.5
+    litellm_params:
+      model: openai/Vendor2/Grok-4.5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- GLM 系列 ---
+  - model_name: gpugeek-glm-5
+    litellm_params:
+      model: openai/Vendor3/glm-5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-glm-5.1
+    litellm_params:
+      model: openai/Vendor2/GLM-5.1
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-glm-5.2
+    litellm_params:
+      model: openai/Vendor2/GLM-5.2
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-glm-4.7
+    litellm_params:
+      model: openai/Vendor3/glm-4.7
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-glm-4.6
+    litellm_params:
+      model: openai/Vendor3/glm-4.6
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-glm-4.5
+    litellm_params:
+      model: openai/Vendor3/glm-4.5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-glm-4.5-air
+    litellm_params:
+      model: openai/Vendor3/glm-4.5-air
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Qwen 系列 ---
+  - model_name: gpugeek-qwen3-max
+    litellm_params:
+      model: openai/Vendor3/qwen3-max
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-max
+    litellm_params:
+      model: openai/Vendor3/qwen-max
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen3.5-plus
+    litellm_params:
+      model: openai/Vendor3/qwen3.5-plus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-plus
+    litellm_params:
+      model: openai/Vendor3/qwen-plus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen3.5-flash
+    litellm_params:
+      model: openai/Vendor3/qwen3.5-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-flash
+    litellm_params:
+      model: openai/Vendor3/qwen-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-turbo
+    litellm_params:
+      model: openai/Vendor3/qwen-turbo
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-long
+    litellm_params:
+      model: openai/Vendor3/qwen-long
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-math-plus
+    litellm_params:
+      model: openai/Vendor3/qwen-math-plus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-coder-plus
+    litellm_params:
+      model: openai/Vendor3/qwen-coder-plus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Qwen VL (视觉) 系列 ---
+  - model_name: gpugeek-qwen3-vl-plus
+    litellm_params:
+      model: openai/Vendor3/qwen3-vl-plus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen3-vl-flash
+    litellm_params:
+      model: openai/Vendor3/qwen3-vl-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-vl-max
+    litellm_params:
+      model: openai/Vendor3/qwen-vl-max
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-vl-plus
+    litellm_params:
+      model: openai/Vendor3/qwen-vl-plus
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen3-vl-32b-thinking
+    litellm_params:
+      model: openai/Vendor3/qwen3-vl-32b-thinking
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen3-vl-32b-instruct
+    litellm_params:
+      model: openai/Vendor3/qwen3-vl-32b-instruct
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Qwen Omni (全模态) 系列 ---
+  - model_name: gpugeek-qwen3-omni-flash
+    litellm_params:
+      model: openai/Vendor3/qwen3-omni-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-qwen-omni-turbo
+    litellm_params:
+      model: openai/Vendor3/qwen-omni-turbo
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Kimi 系列 ---
+  - model_name: gpugeek-kimi-k2.5
+    litellm_params:
+      model: openai/Vendor3/kimi-k2.5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-kimi-k2.6
+    litellm_params:
+      model: openai/Vendor2/Kimi-k2.6
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- MiniMax 系列 ---
+  - model_name: gpugeek-minimax-m2.5
+    litellm_params:
+      model: openai/Vendor3/MiniMax-M2.5
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-minimax-m2.1
+    litellm_params:
+      model: openai/Vendor3/MiniMax-M2.1
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- DeepSeek 系列 ---
+  - model_name: gpugeek-deepseek-v4-flash
+    litellm_params:
+      model: openai/Vendor3/DeepSeek-V4-Flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # --- Doubao 系列 ---
+  - model_name: gpugeek-doubao-seed-1.6
+    litellm_params:
+      model: openai/Volcengine/Doubao-Seed-1.6
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+  - model_name: gpugeek-doubao-seed-1.6-flash
+    litellm_params:
+      model: openai/Volcengine/Doubao-Seed-1.6-flash
+      api_key: os.environ/GPUGEEK_API_KEY
+      api_base: https://api.gpugeek.com/v1
+
+  # ========== 原有直连模型 ==========
+  - model_name: claude-sonnet
+    litellm_params:
+      model: anthropic/claude-3-sonnet-20240229
+      api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: gpt-4o
+    litellm_params:
+      model: openai/gpt-4o
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: deepseek-chat
+    litellm_params:
+      model: openai/deepseek-chat
+      api_key: os.environ/DEEPSEEK_API_KEY
+      api_base: https://api.deepseek.com
+
+litellm_settings:
+  cache: true
+  cache_params:
+    type: redis
+    host: redis
+    port: 6379
+    ttl: 3600
+
+general_settings:
+  master_key: sk-ai-employee-master
+  database_url: postgresql://ai_employee:ChangeMe123!@postgres:5432/ai_employee_os
+  otel: false
+  disable_spend_logs: false

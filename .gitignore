@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env-*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (local data)
+data/
+qdrant_storage/
+pgdata/
+
+# Temporary / test files
+test_*.py
+test_*.json
+test_*.sh
+check_*.py
+check_*.sh
+verify*.py
+verify*.sh
+fix_*.py
+fix_*.sh
+fix_*.sql
+final_*.py
+final_*.sh
+latency_test*.py
+cleanup_*.py
+drop_*.py
+migrate_*.py
+create_*.py
+list_*.py
+gen_*.py
+update_*.py
+daemon.json
+gpugeek_env_append.txt
+init.sql
+compose-*-updated.yml
+chainlit/.chainlit/
